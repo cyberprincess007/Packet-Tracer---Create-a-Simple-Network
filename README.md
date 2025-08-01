@@ -1,4 +1,3 @@
-# Packet-Tracer---Create-a-Simple-Network
 # Packet Tracer - Create a Simple Network
 
 ## Objective
